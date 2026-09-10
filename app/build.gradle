@@ -6,13 +6,14 @@ android {
         applicationId 'andjelka.kvizpliz'
         minSdkVersion 24
         targetSdkVersion 37
-        versionCode 42 // Nije korišćen
-        versionName '2.7' // Nije korišćen
+        versionCode 44 // Nije korišćen
+        versionName '2.9' // Nije korišćen
         testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
     }
     buildTypes {
         release {
-            minifyEnabled false
+            minifyEnabled true
+            shrinkResources true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
             debuggable false
         }
