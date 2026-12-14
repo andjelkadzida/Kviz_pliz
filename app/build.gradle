@@ -28,7 +28,7 @@ android {
 
 dependencies {
     implementation 'com.google.android.gms:play-services-ads:24.5.0'
-    implementation "com.google.android.gms:play-services-games-v2:21.0.0"
+    implementation "com.google.android.gms:play-services-games-v2:22.1.0"
     implementation 'com.google.firebase:firebase-analytics:23.0.0'
 
     implementation fileTree(include: ['*.jar'], dir: 'libs')
